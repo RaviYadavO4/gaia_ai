@@ -22,8 +22,11 @@ A clean and intuitive Flutter app that replicates key features of the Gaia AI pl
 
 1. **Clone the repository**:
    ```bash
-   git https://github.com/RaviYadavO4/gaia_ai.git
+   git clone https://github.com/RaviYadavO4/gaia_ai.git
+   ```
+   ```bash
    cd gaia_ai
+   ```
 
 2. **Install dependencies:**
 
@@ -36,7 +39,7 @@ A clean and intuitive Flutter app that replicates key features of the Gaia AI pl
 - just_audio: ^0.10.2
 - flutter_sound: ^9.28.0
 - permission_handler: ^12.0.0+1
-- lutter_spinkit: ^5.2.1
+- flutter_spinkit: ^5.2.1
 - audioplayers: ^6.4.0
 - cloud_firestore: ^5.6.7
 - intl: ^0.20.2
