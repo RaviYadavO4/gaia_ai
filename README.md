@@ -1,5 +1,8 @@
 # 📰 Gaia AI App
 
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://docs.flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/guides)
+
 A clean and intuitive Flutter app that replicates key features of the Gaia AI platform, including authentication, vision recording, and AI-driven chat. Built with a focus on modularity and smooth user experience, using Firebase for authentication and a mock API for AI interactions.
 
 ---
